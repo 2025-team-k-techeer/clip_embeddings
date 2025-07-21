@@ -2,6 +2,8 @@ import os
 import unicodedata
 
 
+import utils.transport
+import utils.session
 def normalize_filename(filename: str) -> str:
     """
     파일명을 유니코드 정규화 (NFC 방식: 한글 조합형 → 완성형)
